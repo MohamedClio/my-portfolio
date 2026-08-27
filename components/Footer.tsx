@@ -37,11 +37,10 @@ export default function Footer() {
         {/* Logo + copyright */}
         <div className="flex items-center gap-3">
           <div
-            className="w-7 h-7 rounded-lg flex items-center justify-center"
-            style={{ background: 'linear-gradient(135deg in oklch, var(--color-accent), var(--color-accent-2))' }}
+            className="w-7 h-7 rounded-lg flex items-center justify-center overflow-hidden shrink-0"
             aria-hidden="true"
           >
-            <Code className="w-3.5 h-3.5 text-white" />
+            <img src="/logo.jpg" alt="" className="w-full h-full object-cover" />
           </div>
           <p className="text-sm" style={{ color: 'var(--color-text-dim)' }}>
             {t('copyright')}

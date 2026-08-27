@@ -56,10 +56,10 @@ export default function Header() {
             aria-label="Home"
           >
             <div
-              className="w-8 h-8 rounded-lg flex items-center justify-center"
-              style={{ background: 'linear-gradient(135deg in oklch, oklch(68% 0.24 275), oklch(72% 0.20 310))' }}
+              className="w-8 h-8 rounded-lg flex items-center justify-center overflow-hidden shrink-0"
+              aria-hidden="true"
             >
-              <Code className="w-4 h-4 text-white" />
+              <img src="/logo.jpg" alt="" className="w-full h-full object-cover" />
             </div>
             <span
               className="font-bold text-sm tracking-tight"
