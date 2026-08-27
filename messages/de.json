@@ -1,0 +1,279 @@
+{
+  "Header": {
+    "nav_about": "Über mich",
+    "nav_skills": "Fähigkeiten",
+    "nav_featured": "Hervorgehoben",
+    "nav_projects": "Projekte",
+    "nav_experience": "Erfahrung",
+    "nav_contact": "Kontakt",
+    "resume": "Lebenslauf"
+  },
+  "Hero": {
+    "badge": "Verfügbar für neue Möglichkeiten",
+    "title_part1": "Senior QA Automation",
+    "title_part2": "& Flutter Engineer",
+    "bio": "Hintergrund in <strong>Nachrichten- und Elektroniktechnik</strong>. Entwicklung hochwertiger, skalierbarer mobiler Anwendungen und robuster automatisierter Test-Ökosysteme, die schnell ausgeliefert werden und zuverlässig bleiben.",
+    "cta_work": "Meine Arbeit ansehen",
+    "cta_contact": "Kontakt aufnehmen"
+  },
+  "About": {
+    "label": "Über mich",
+    "title": "Der Ingenieur hinter der Arbeit",
+    "description1": "Ich bin ein vielseitiger Software Engineer und Technical Project Manager mit über 10 Jahren kombinierter Erfahrung in Mobile App Development (Flutter), QA Automation, agiler Projektleitung und Systems Engineering.",
+    "description2": "Ich habe eine nachgewiesene Erfolgsbilanz im Entwurf, der Entwicklung und der Veröffentlichung von KI-gestützten mobilen Apps von Grund auf, der Führung funktionsübergreifender Teams durch Scrum-Transformationen und der Bereitstellung automatisierter Test-Ökosysteme.",
+    "stats": {
+      "years": "10+",
+      "years_label": "Jahre Engineering",
+      "frameworks": "10+",
+      "frameworks_label": "Frameworks & Tools",
+      "apps": "3+",
+      "apps_label": "Apps veröffentlicht"
+    },
+    "contact_items": {
+      "email": "herrmclio@gmail.com",
+      "linkedin": "/in/mohamed-clio",
+      "github": "@MohamedClio"
+    }
+  },
+  "Skills": {
+    "label": "Tech Stack",
+    "title": "Fähigkeiten & Technologien",
+    "description": "Ein umfassendes Toolkit, aufgebaut über Jahre der mobilen Entwicklung, QA-Engineering und technischen Führung.",
+    "mobile": "Mobil",
+    "web": "Web & Backend",
+    "qa": "QA & Testing",
+    "devops": "DevOps & Cloud",
+    "ai": "KI & Integrationen",
+    "management": "Management",
+    "items": {
+      "mobile": ["Flutter", "Dart", "React Native", "iOS", "Android"],
+      "web": ["Next.js", "React", "TypeScript", "Node.js", "REST APIs"],
+      "qa": ["Selenium", "Appium", "Playwright", "Cypress", "TestNG", "REST Assured"],
+      "devops": ["GitHub Actions", "Jenkins", "Docker", "Firebase", "CI/CD"],
+      "ai": ["LLM APIs", "OpenAI", "RevenueCat", "Prompt Engineering"],
+      "management": ["Agile / Scrum", "Sprint Planning", "Clockify", "Jira", "Team Leadership"]
+    }
+  },
+  "Featured": {
+    "label": "Hervorgehobenes Projekt",
+    "title": "Flaggschiff-Arbeit",
+    "badges": {
+      "live": "Live im Google Play Store",
+      "beta": "iOS Beta"
+    },
+    "project": {
+      "name_part1": "German",
+      "name_part2": "Pod",
+      "description": "KI-gestützte mobile Anwendung zum Deutschlernen und Vokabeltraining. Cross-Platform (Android & iOS) mit intelligenter Inhaltsgenerierung, Live-Sprachpraxis und immersiven Rollenspielszenarien.",
+      "features": {
+        "0": {
+          "title": "KI-generierte Übungsinhalte",
+          "description": "Personalisierte Vokabelübungen aus eigenen Texten oder hochgeladenen Bildern generieren, mit modernsten LLMs."
+        },
+        "1": {
+          "title": "Live-Sprachpraxis & Chat",
+          "description": "Echtzeit-Sprachunterhaltungen mit KI in rollenbasierten Szenarien — Restaurant, Reisen, Business — für immersives Lernen."
+        },
+        "2": {
+          "title": "Rollenspielszenarien",
+          "description": "Strukturierte Konversationssimulationen, die reale Anwendungsfälle der deutschen Sprache mit adaptivem KI-Feedback abdecken."
+        }
+      },
+      "tags": ["Flutter", "Dart", "KI / LLM", "RevenueCat", "Firebase", "Google Play"],
+      "cta": "Google Play Store"
+    }
+  },
+  "Projects": {
+    "label": "Projekte",
+    "title": "Weitere Arbeiten",
+    "description": "Eine Auswahl von Webanwendungen, die zur Lösung realer Probleme entwickelt wurden — jede mit einer Demo und detaillierten Informationen.",
+    "cta_view": "Details & Demo ansehen",
+    "close": "Details schließen",
+    "tech_stack": "Technologie-Stack",
+    "the_problem": "Das Problem",
+    "the_solution": "Die Lösung",
+    "items": {
+      "0": {
+        "title": "Simon-Spiel",
+        "tagline": "Für Mobilgeräte optimierte Gedächtnisherausforderung mit Audio",
+        "description": "Eine vollständig responsive Rekonstruktion des klassischen Simon-Gedächtnisspiels mit unterschiedlichen Audiotönen für jede Farbe.",
+        "problem": "Klassische Simon-Spiele wirken auf dem Handy oft klobig — schlechte Touch-Bereiche, kein Audio und Layouts, die auf kleinen Bildschirmen kaputt gehen.",
+        "solution": "Eine touch-optimierte Implementierung mit großen Tippzonen, Web-Audio-API-Tönen pro Pad und CSS-Animationen, synchronisiert mit dem Spieltimer.",
+        "tags": ["JavaScript", "CSS3", "Web Audio API", "Responsive Design"]
+      },
+      "1": {
+        "title": "Interaktiver Würfelroller",
+        "tagline": "Schnelles, animiertes Würfel-Utility für Tabletop-Spiele",
+        "description": "Ein schnelles Web-Utility zum Rollen beliebiger Würfelkombinationen mit reibungslosen CSS-3D-Flip-Animationen und Rollverlauf.",
+        "problem": "Die meisten Würfelroller sind entweder zu komplex oder optisch langweilig — Benutzer wollen schnelle, zufriedenstellende Würfe.",
+        "solution": "Erstellt mit reinem JS und CSS-3D-Transformationen für ein taktiles Gefühl. Der Rollverlauf bleibt in sessionStorage. Keine Abhängigkeiten.",
+        "tags": ["JavaScript", "CSS 3D Transforms", "sessionStorage"]
+      },
+      "2": {
+        "title": "Note Keeper App",
+        "tagline": "Tägliche Notizen sofort organisieren, suchen und verwalten",
+        "description": "Eine Webanwendung zum Erstellen, Bearbeiten, Suchen und farbigen Markieren von Notizen. Unterstützt Markdown-ähnliche Formatierung und Volltextsuche.",
+        "problem": "Browserbasierte Notizen-Apps erfordern oft Konten oder verlieren Daten beim Neuladen — Benutzer benötigen etwas Beständiges und Schnelles.",
+        "solution": "Basiert auf localStorage mit debouncierter Volltextsuche. Farbliche Etiketten und Drag-to-Reorder-Karten sorgen für ein Premium-Gefühl.",
+        "tags": ["React", "localStorage", "TypeScript", "CSS Grid"]
+      }
+    }
+  },
+  "Experience": {
+    "label": "Erfahrung",
+    "title": "Karriere & Einfluss",
+    "description": "Eine Erfolgsbilanz in der Qualitätssicherung, der Förderung agiler Transformationen und der Auslieferung langlebiger Produkte.",
+    "agile_achievement": {
+      "label": "HAUPT-ERFOLG — AGILE TRANSFORMATION",
+      "title": "Technical Project Manager",
+      "description": "Führung einer agilen Transformation für ein funktionsübergreifendes Team, Übergang von Ad-hoc-Management zu 2-wöchigen Scrum-Sprints, Etablierung klarer Teamrichtlinien und Verwaltung von über 500 Tickets.",
+      "stat1_value": "6",
+      "stat1_label": "Teammitglieder",
+      "stat2_value": "500",
+      "stat2_suffix": "+",
+      "stat2_label": "Verwaltete Tickets",
+      "stat3_value": "14",
+      "stat3_suffix": "T",
+      "stat3_label": "Scrum-Sprints",
+      "stat4_value": "100",
+      "stat4_suffix": "%",
+      "stat4_label": "Liefer-Skalierung"
+    },
+    "items": {
+      "0": {
+        "role": "Gründer & Solo-Entwickler",
+        "company": "GermanPod",
+        "period": "Mai 2026 — Heute",
+        "location": "Solingen, Deutschland",
+        "bullets": {
+          "0": "Entwurf und Veröffentlichung einer produktionsreifen, plattformübergreifenden mobilen Anwendung mit Flutter & Dart zum Deutschlernen.",
+          "1": "Implementierung lokaler Datenspeicherung mit Drift, Optimierung von Datenbankabfragen und Indizierung für reibungslose Offline-Leistung.",
+          "2": "Integration fortschrittlicher KI/LLM-Funktionen, einschließlich interaktivem Sprach-/Text-Chat mit Echtzeit-Grammatikkorrektur und themenbezogener Satzgenerierung.",
+          "3": "Erreichen einer Testautomatisierungsabdeckung von 80% mit Patrol, integriert in Allure Reports für UI- und Regressionstests."
+        },
+        "tags": ["Flutter", "Dart", "Drift", "KI/LLM", "RevenueCat", "Patrol"]
+      },
+      "1": {
+        "role": "Technical Project Manager",
+        "company": "Zcreatorz",
+        "period": "Mai 2025 — Juni 2026",
+        "location": "Kairo, Ägypten (Remote)",
+        "bullets": {
+          "0": "Leitung eines funktionsübergreifenden 6-köpfigen Teams (Backend, Flutter, UI/UX) zur Skalierung der Produktbereitstellung und Optimierung von Workflows.",
+          "1": "Führung einer agilen Transformation, Umstellung des Teams von Ad-hoc-Aufgabenverwaltung auf 2-wöchige Scrum-Sprints.",
+          "2": "Einführung von Jira zur Verwaltung von über 500 Tickets, Integration mit GitHub und Clockify.",
+          "3": "Durchführung technischer Audits mit KI-Tools (Gemini, Claude), um Schwachstellen zu beheben und kritische Fehler zu lösen."
+        },
+        "tags": ["Agile", "Scrum", "Jira", "Clockify", "KI-Tools"]
+      },
+      "2": {
+        "role": "Senior QA Engineer / Frontend QA",
+        "company": "go-e",
+        "period": "Sep 2021 — Dez 2023",
+        "location": "Berlin, Deutschland",
+        "bullets": {
+          "0": "Aufbau von mobilen Automatisierungs-Frameworks von Grund auf für 3 mobile Apps mit Appium, Java, TestNG und Maven (POM-Architektur).",
+          "1": "Migration des bestehenden Automatisierungs-Frameworks zu Detox mit JavaScript/TypeScript für Grey-Box-Tests von React Native-Apps.",
+          "2": "Aufbau eines Web-Automatisierungs-Frameworks mit Playwright (JavaScript/TypeScript) für browserübergreifende Regressionsabdeckung."
+        },
+        "tags": ["Appium", "Detox", "Playwright", "Java", "TypeScript"]
+      },
+      "3": {
+        "role": "Software Engineer II (QA)",
+        "company": "Swvl",
+        "period": "Dez 2020 — Aug 2021",
+        "location": "Kairo, Ägypten",
+        "bullets": {
+          "0": "Automatisierung von Sprint-Stories für das Team und Mitwirkung an der CI-Implementierung mit Kotlin und Java.",
+          "1": "Testen von APIs für Kunden- und Fahrer-Apps unter iOS und Android, Erstellung von Testfällen für manuelle und Automatisierungs-Pipelines."
+        },
+        "tags": ["Kotlin", "Java", "API-Testing", "CI/CD"]
+      },
+      "4": {
+        "role": "RPA Testing Engineer",
+        "company": "Advansys ESC",
+        "period": "Okt 2019 — Dez 2020",
+        "location": "Kairo, Ägypten",
+        "bullets": {
+          "0": "Verantwortung für RPA-Testaktivitäten, einschließlich High-Level-Szenariodesign, Risikoanalyse und Abschlussberichterstattung.",
+          "1": "Ausführung von Testfällen über Blue Prism, UiPath und OCR-Tools; Verfolgung von Fehlern in Jira.",
+          "2": "Lieferung von Automatisierungsprojekten in verschiedenen Sektoren (Medizin, Finanzen, Versicherungen, Kommunikation)."
+        },
+        "tags": ["RPA", "Blue Prism", "UiPath", "Jira"]
+      },
+      "5": {
+        "role": "Software Testing Engineer",
+        "company": "Vezeeta.com",
+        "period": "Feb 2019 — Okt 2019",
+        "location": "Kairo, Ägypten",
+        "bullets": {
+          "0": "Testen von Registrierungs- und Zahlungsabläufen für Patienten- & Ärzte-Apps, Vezeeta-Website und Webplattform zur Terminplanung.",
+          "1": "Entwurf von Test-Suites; Durchführung von funktionalen, UI/UX-, Sicherheits- und API-Tests; Validierung von DB-Abfragen.",
+          "2": "Durchführung von Regressions-, Sanity- und UAT-Tests; Teilnahme an Go-Live-Entscheidungen für Produktionsfreigaben."
+        },
+        "tags": ["UI/UX-Testing", "API-Testing", "VSTS", "SQL"]
+      },
+      "6": {
+        "role": "Software Testing Engineer",
+        "company": "International Turnkey Systems (ITS)",
+        "period": "Apr 2018 — Feb 2019",
+        "location": "Kairo, Ägypten",
+        "bullets": {
+          "0": "Testen von Internet-Banking-Diensten (Ethix-Net) und Mobile-Banking-Apps unter Android und iOS.",
+          "1": "Erstellung von SQL-Skripten zur Konfiguration von Systemeigenschaften; Verwaltung von Software-Release-Konfigurationen.",
+          "2": "Überprüfung anfänglicher Fehlerursachen auf Anwendungs-, Mittel-, Dienst- und Netzebene vor Eskalation von Problemen."
+        },
+        "tags": ["Banking", "Regressionstests", "SQL"]
+      },
+      "7": {
+        "role": "Field Engineer",
+        "company": "Summit Technology Solutions",
+        "period": "Jan 2014 — Dez 2017",
+        "location": "Kairo, Ägypten",
+        "bullets": {
+          "0": "Innenministerium: Installation und Wartung von IP-Kamera-Sicherheitssystemen in über 130 Polizeistationen.",
+          "1": "Al-Masah Hotel: Installation von über 200 Kameras und Upgrade von Core-/Speicherservern.",
+          "2": "Beni Suef & Sohag Stadien: Beratung zur Lösung der Integration von Samsung-Kameras mit Pelco-Umgebungen."
+        },
+        "tags": ["IP-Kameras", "Systemintegration", "Hardware"]
+      }
+    }
+  },
+  "Education": {
+    "label": "Bildung",
+    "title": "Akademischer Hintergrund",
+    "items": {
+      "0": {
+        "degree": "Bachelor of Engineering",
+        "field": "Nachrichten-, Elektronik- und Kommunikationstechnik",
+        "institution": "Thebes Academy",
+        "period": "2007 — 2013",
+        "highlights": {
+          "0": "GSM, GPRS und HSPA",
+          "1": "Signalverarbeitung und digitale Kommunikationssysteme",
+          "2": "Elektronikdesign und Prinzipien eingebetteter Systeme"
+        }
+      }
+    }
+  },
+  "Contact": {
+    "label": "Kontakt",
+    "title": "Lassen Sie uns zusammenarbeiten",
+    "description": "Derzeit offen für neue Möglichkeiten in den Bereichen Software Engineering, QA-Automatisierung und technisches Management. Mein Posteingang ist immer offen.",
+    "form": {
+      "name": "Name",
+      "name_placeholder": "Max Mustermann",
+      "email": "E-Mail",
+      "email_placeholder": "max@beispiel.de",
+      "message": "Nachricht",
+      "message_placeholder": "Wie kann ich Ihnen helfen?",
+      "submit": "Nachricht senden",
+      "sending": "Wird gesendet...",
+      "success": "Nachricht erfolgreich gesendet!",
+      "error": "Senden fehlgeschlagen. Bitte versuchen Sie es später noch einmal."
+    }
+  },
+  "Footer": {
+    "copyright": "© 2026 Mohamed Clio. Alle Rechte vorbehalten."
+  }
+}

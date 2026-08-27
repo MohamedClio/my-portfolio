@@ -8,6 +8,7 @@ export interface Project {
   tags: string[];
   videoSrc?: string;
   gifSrc?: string;
+  imageSrc?: string;
   liveUrl?: string;
   githubUrl?: string;
   icon: string; // emoji or icon name

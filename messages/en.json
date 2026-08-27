@@ -1,0 +1,279 @@
+{
+  "Header": {
+    "nav_about": "About",
+    "nav_skills": "Skills",
+    "nav_featured": "Featured",
+    "nav_projects": "Projects",
+    "nav_experience": "Experience",
+    "nav_contact": "Contact",
+    "resume": "Resume"
+  },
+  "Hero": {
+    "badge": "Available for new opportunities",
+    "title_part1": "Senior QA Automation",
+    "title_part2": "& Flutter Engineer",
+    "bio": "Background in <strong>Communications & Electronics Engineering</strong>. Building high-quality, scalable mobile applications and robust automated test ecosystems that ship fast and stay reliable.",
+    "cta_work": "View My Work",
+    "cta_contact": "Get in Touch"
+  },
+  "About": {
+    "label": "About Me",
+    "title": "The engineer behind the work",
+    "description1": "I am a Versatile Software Engineer and Technical Project Manager with 10+ years of combined experience spanning Mobile App Development (Flutter), QA Automation Architecture, Agile Project Leadership, and Systems Engineering.",
+    "description2": "I have a proven track record of designing, building, and publishing AI-powered mobile apps from scratch, leading cross-functional teams through Scrum transformations, and delivering automated test ecosystems for enterprise software.",
+    "stats": {
+      "years": "10+",
+      "years_label": "Years Engineering",
+      "frameworks": "10+",
+      "frameworks_label": "Frameworks & Tools",
+      "apps": "3+",
+      "apps_label": "Apps Shipped"
+    },
+    "contact_items": {
+      "email": "herrmclio@gmail.com",
+      "linkedin": "/in/mohamed-clio",
+      "github": "@MohamedClio"
+    }
+  },
+  "Skills": {
+    "label": "Tech Stack",
+    "title": "Skills & Technologies",
+    "description": "A comprehensive toolkit built over years of mobile development, QA engineering, and technical leadership.",
+    "mobile": "Mobile",
+    "web": "Web & Backend",
+    "qa": "QA & Testing",
+    "devops": "DevOps & Cloud",
+    "ai": "AI & Integrations",
+    "management": "Management",
+    "items": {
+      "mobile": ["Flutter", "Dart", "React Native", "iOS", "Android"],
+      "web": ["Next.js", "React", "TypeScript", "Node.js", "REST APIs"],
+      "qa": ["Selenium", "Appium", "Playwright", "Cypress", "TestNG", "REST Assured"],
+      "devops": ["GitHub Actions", "Jenkins", "Docker", "Firebase", "CI/CD"],
+      "ai": ["LLM APIs", "OpenAI", "RevenueCat", "Prompt Engineering"],
+      "management": ["Agile / Scrum", "Sprint Planning", "Clockify", "Jira", "Team Leadership"]
+    }
+  },
+  "Featured": {
+    "label": "Featured Project",
+    "title": "Flagship Work",
+    "badges": {
+      "live": "Live on Google Play Store",
+      "beta": "iOS Beta"
+    },
+    "project": {
+      "name_part1": "German",
+      "name_part2": "Pod",
+      "description": "AI-powered German language learning and vocabulary memorization mobile application. Cross-platform (Android & iOS) with intelligent content generation, live voice practice, and immersive roleplay scenarios.",
+      "features": {
+        "0": {
+          "title": "AI-Generated Practice Content",
+          "description": "Generate personalized vocabulary exercises from custom text or uploaded images using state-of-the-art LLMs."
+        },
+        "1": {
+          "title": "Live Voice Practice & Speech Chat",
+          "description": "Real-time voice conversations with AI in role-based scenarios — restaurant, travel, business — for immersive learning."
+        },
+        "2": {
+          "title": "Roleplay Scenarios",
+          "description": "Structured conversation simulations covering real-world German language use cases with adaptive AI feedback."
+        }
+      },
+      "tags": ["Flutter", "Dart", "AI / LLM", "RevenueCat", "Firebase", "Google Play"],
+      "cta": "Google Play Store"
+    }
+  },
+  "Projects": {
+    "label": "Projects",
+    "title": "Other Work",
+    "description": "A selection of web applications built to solve real problems — each with a demo and detailed breakdown.",
+    "cta_view": "View Details & Demo",
+    "close": "Close details",
+    "tech_stack": "Tech Stack",
+    "the_problem": "The Problem",
+    "the_solution": "The Solution",
+    "items": {
+      "0": {
+        "title": "Simon Game",
+        "tagline": "Mobile-optimized memory challenge with audio cues",
+        "description": "A fully responsive, mobile-first recreation of the classic Simon memory game with distinct audio cues for each color and animated button press feedback.",
+        "problem": "Classic Simon games feel clunky on mobile — poor touch targets, no audio, and layouts that break on small screens.",
+        "solution": "Built a touch-first implementation with large tap zones (≥ 44px), Web Audio API tones per pad, and CSS animations synced to the game sequence timer.",
+        "tags": ["JavaScript", "CSS3", "Web Audio API", "Responsive Design"]
+      },
+      "1": {
+        "title": "Interactive Dice Roller",
+        "tagline": "Fast, animated dice utility for tabletop games",
+        "description": "A snappy web utility for rolling any combination of dice (d4, d6, d8, d10, d12, d20) with smooth CSS 3D flip animations and roll history.",
+        "problem": "Most dice rollers are either too complex or visually boring — users want a fast, satisfying roll with clear results.",
+        "solution": "Built with pure JS and CSS 3D transforms for a tactile feel. Roll history persists in sessionStorage. Zero dependencies, sub-50ms response.",
+        "tags": ["JavaScript", "CSS 3D Transforms", "sessionStorage"]
+      },
+      "2": {
+        "title": "Note Keeper App",
+        "tagline": "Organize, search, and manage daily notes instantly",
+        "description": "A web application for creating, editing, searching, and color-coding notes. Supports markdown-style formatting, tags, and instant full-text search.",
+        "problem": "Browser-based note apps either require accounts or lose data on refresh — users need something persistent and instant.",
+        "solution": "Built around localStorage with debounced full-text search across titles and body. Color labels and drag-to-reorder cards make it feel premium.",
+        "tags": ["React", "localStorage", "TypeScript", "CSS Grid"]
+      }
+    }
+  },
+  "Experience": {
+    "label": "Experience",
+    "title": "Career & Impact",
+    "description": "A track record of engineering quality, driving agile transformation, and shipping products that last.",
+    "agile_achievement": {
+      "label": "KEY ACHIEVEMENT — AGILE TRANSFORMATION",
+      "title": "Technical Project Manager",
+      "description": "Spearheaded Agile transformation for a cross-functional team, transitioning from ad-hoc management to 2-week Scrum sprints, establishing clear team policies and managing 500+ tickets.",
+      "stat1_value": "6",
+      "stat1_label": "Team Members",
+      "stat2_value": "500",
+      "stat2_suffix": "+",
+      "stat2_label": "Tickets Managed",
+      "stat3_value": "14",
+      "stat3_suffix": "d",
+      "stat3_label": "Scrum Sprints",
+      "stat4_value": "100",
+      "stat4_suffix": "%",
+      "stat4_label": "Delivery scaling"
+    },
+    "items": {
+      "0": {
+        "role": "Founder & Solo Developer",
+        "company": "GermanPod",
+        "period": "May 2026 — Present",
+        "location": "Solingen, Germany",
+        "bullets": {
+          "0": "Architected and published a production cross-platform mobile application using Flutter & Dart for German vocabulary memorization and contextual practice.",
+          "1": "Implemented backend local storage and data persistence utilizing Drift, optimizing local database queries and indexing for seamless offline performance.",
+          "2": "Integrated advanced AI/LLM features, including live interactive speech/text chat with real-time grammar corrections, topic-based sentence generation, and podcast episode vocabulary extraction.",
+          "3": "Achieved 80% test automation coverage using Patrol integrated with Allure Reports for UI and regression testing."
+        },
+        "tags": ["Flutter", "Dart", "Drift", "AI/LLM", "RevenueCat", "Patrol"]
+      },
+      "1": {
+        "role": "Technical Project Manager",
+        "company": "Zcreatorz",
+        "period": "May 2025 — June 2026",
+        "location": "Cairo, Egypt (Remote)",
+        "bullets": {
+          "0": "Led a cross-functional team of 6 (Backend, Flutter, UI/UX) to scale product delivery and optimize workflows.",
+          "1": "Spearheaded Agile transformation, transitioning the team from ad-hoc task management to 2-week Scrum sprints.",
+          "2": "Implemented Jira to manage 500+ tickets, integrating it with GitHub and Clockify.",
+          "3": "Conducted technical audits leveraging AI tools (Gemini, Claude) to patch vulnerabilities and resolve critical bugs."
+        },
+        "tags": ["Agile", "Scrum", "Jira", "Clockify", "AI Tools"]
+      },
+      "2": {
+        "role": "Senior QA Engineer / Frontend QA",
+        "company": "go-e",
+        "period": "Sep 2021 — Dec 2023",
+        "location": "Berlin, Germany",
+        "bullets": {
+          "0": "Built mobile automation frameworks from scratch for 3 mobile apps using Appium, Java, TestNG, and Maven with POM architecture.",
+          "1": "Migrated existing automation framework to Detox with JavaScript/TypeScript for grey-box testing of React Native apps.",
+          "2": "Built a web automation framework using Playwright (JavaScript/TypeScript) for cross-browser regression coverage."
+        },
+        "tags": ["Appium", "Detox", "Playwright", "Java", "TypeScript"]
+      },
+      "3": {
+        "role": "Software Engineer II (QA)",
+        "company": "Swvl",
+        "period": "Dec 2020 — Aug 2021",
+        "location": "Cairo, Egypt",
+        "bullets": {
+          "0": "Automated sprint stories for the squad and contributed to CI implementation using Kotlin and Java.",
+          "1": "Tested APIs for customer and captain apps across iOS and Android, authoring test cases for both manual and automation pipelines each sprint."
+        },
+        "tags": ["Kotlin", "Java", "API Testing", "CI/CD"]
+      },
+      "4": {
+        "role": "RPA Testing Engineer",
+        "company": "Advansys ESC",
+        "period": "Oct 2019 — Dec 2020",
+        "location": "Cairo, Egypt",
+        "bullets": {
+          "0": "Owned RPA testing activities including high-level scenario design, risk analysis, and closure reporting.",
+          "1": "Executed test cases across Blue Prism, UiPath, and OCR tools; tracked bug lifecycles in Jira.",
+          "2": "Delivered automation projects across diverse sectors including medical, finance, insurance, and communications."
+        },
+        "tags": ["RPA", "Blue Prism", "UiPath", "Jira"]
+      },
+      "5": {
+        "role": "Software Testing Engineer",
+        "company": "Vezeeta.com",
+        "period": "Feb 2019 — Oct 2019",
+        "location": "Cairo, Egypt",
+        "bullets": {
+          "0": "Tested signup and payment flows for Patients & Doctors mobile apps, Vezeeta website, and scheduling web platform.",
+          "1": "Designed test suites; executed functional, UI/UX, security, and API tests; validated DB queries.",
+          "2": "Performed regression, sanity, and UAT testing; participated in go-live decisions for production releases."
+        },
+        "tags": ["UI/UX Testing", "API Testing", "VSTS", "SQL"]
+      },
+      "6": {
+        "role": "Software Testing Engineer",
+        "company": "International Turnkey Systems (ITS)",
+        "period": "Apr 2018 — Feb 2019",
+        "location": "Cairo, Egypt",
+        "bullets": {
+          "0": "Tested Internet banking services (Ethix-Net) and mobile banking apps on Android and iOS.",
+          "1": "Wrote SQL scripts to configure system properties; managed software release configurations and prepared client-facing release notes.",
+          "2": "Verified initial root causes across application, middle, service, and net layers before escalating issues."
+        },
+        "tags": ["Banking", "Regression Testing", "SQL"]
+      },
+      "7": {
+        "role": "Field Engineer",
+        "company": "Summit Technology Solutions",
+        "period": "Jan 2014 — Dec 2017",
+        "location": "Cairo, Egypt",
+        "bullets": {
+          "0": "Ministry of Interior: Installed and maintained IP camera security systems across 130+ police stations.",
+          "1": "Al-Masah Hotel: Installed 200+ cameras and upgraded core/storage servers.",
+          "2": "Beni Suef & Sohag Stadiums: Acted as consultant to resolve integration of Samsung cameras with Pelco environments."
+        },
+        "tags": ["IP Cameras", "Systems Integration", "Hardware"]
+      }
+    }
+  },
+  "Education": {
+    "label": "Education",
+    "title": "Academic Background",
+    "items": {
+      "0": {
+        "degree": "Bachelor of Engineering",
+        "field": "Electrical, Electronics and Communications Engineering",
+        "institution": "Thebes Academy",
+        "period": "2007 — 2013",
+        "highlights": {
+          "0": "GSM, GPRS and HSPA",
+          "1": "Signal processing and digital communications systems",
+          "2": "Electronics design and embedded systems principles"
+        }
+      }
+    }
+  },
+  "Contact": {
+    "label": "Contact",
+    "title": "Let's work together",
+    "description": "Currently exploring new opportunities in Software Engineering, QA Automation, and Technical Management. My inbox is always open.",
+    "form": {
+      "name": "Name",
+      "name_placeholder": "John Doe",
+      "email": "Email",
+      "email_placeholder": "john@example.com",
+      "message": "Message",
+      "message_placeholder": "How can I help you?",
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "success": "Message sent successfully!",
+      "error": "Failed to send message. Please try again later."
+    }
+  },
+  "Footer": {
+    "copyright": "© 2026 Mohamed Clio. All rights reserved."
+  }
+}
