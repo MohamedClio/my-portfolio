@@ -92,16 +92,6 @@ export default function FeaturedProject() {
                   <span className="w-1.5 h-1.5 rounded-full bg-green-400" />
                   {t('badges.live')}
                 </span>
-                <span
-                  className="inline-flex items-center gap-1.5 text-xs font-bold px-2.5 py-1 rounded-full"
-                  style={{
-                    background: 'oklch(68% 0.24 275 / 0.12)',
-                    border: '1px solid oklch(68% 0.24 275 / 0.3)',
-                    color: 'var(--color-accent-light)',
-                  }}
-                >
-                  {t('badges.beta')}
-                </span>
               </motion.div>
 
               {/* Title */}
@@ -123,6 +113,21 @@ export default function FeaturedProject() {
                   }}
                 >{t('project.name_part2')}</span>
               </motion.h3>
+
+              <motion.a
+                custom={1.5}
+                variants={fadeIn}
+                initial="hidden"
+                whileInView="show"
+                viewport={{ once: true }}
+                href="https://www.germanpod.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-sm font-medium mb-4"
+                style={{ color: 'var(--color-accent-light)', textDecoration: 'none' }}
+              >
+                🌐 www.germanpod.app
+              </motion.a>
 
               <motion.p
                 custom={2}
@@ -199,18 +204,35 @@ export default function FeaturedProject() {
                 initial="hidden"
                 whileInView="show"
                 viewport={{ once: true }}
-                className="flex flex-wrap gap-3"
+                className="grid grid-cols-2 gap-3"
               >
+                {/* Google Play Store */}
                 <a
                   href="https://play.google.com/store/apps/details?id=com.clio.germanpod&pcampaignid=web_share"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-primary text-sm"
                   aria-label="View GermanPod on Google Play Store"
+                  style={{ justifyContent: 'center', whiteSpace: 'nowrap' }}
                 >
-                  <Smartphone className="w-4 h-4" />
+                  <svg className="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.487 1.487 0 0 0-.227.795v20.562c0 .289.077.56.211.795l10.087-10.087L1.337.924zm11.357 10.652l2.604-2.604-11.786-6.676 9.182 9.28zm0 2.78l-9.302 9.302 11.898-6.738-2.596-2.564z"/>
+                  </svg>
                   {t('project.cta')}
-                  <ExternalLink className="w-3.5 h-3.5 opacity-70" />
+                </a>
+                {/* App Store */}
+                <a
+                  href="https://apps.apple.com/us/app/germanpod/id6802098018"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-primary text-sm"
+                  aria-label="View GermanPod on the App Store"
+                  style={{ justifyContent: 'center', whiteSpace: 'nowrap' }}
+                >
+                  <svg className="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+                  </svg>
+                  App Store
                 </a>
               </motion.div>
             </div>
